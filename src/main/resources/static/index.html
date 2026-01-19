@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guessing Game</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Orbitron:wght@500&family=Roboto+Mono&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="floating-numbers"></div>
+
+<div class="layout" id="layout">
+    <div class="game-panel" id="panel">
+        <header>
+            <h1>GUESSING GAME</h1>
+            <span id="level">LEVEL 1</span>
+        </header>
+
+        <p id="message">Guess a number between 1 and 10</p>
+
+        <input
+                type="number"
+                id="guess"
+                placeholder="Type number & press Enter"
+                autofocus
+                min="1"
+                max="20"
+                step="0"
+                required
+        >
+
+        <div class="buttons">
+            <button onclick="sendGuess()">SUBMIT</button>
+            <button class="secondary" onclick="playAgain()">RESET</button>
+        </div>
+
+        <div class="progress">
+            <div class="fill" id="fill"></div>
+        </div>
+    </div>
+</div>
+
+<script src="index.js"></script>
+<script src="id.js"></script>
+</body>
+</html>
