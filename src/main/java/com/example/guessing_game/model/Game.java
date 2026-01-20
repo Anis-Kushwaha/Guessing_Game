@@ -21,7 +21,8 @@ public class Game {
 
     public String guess(int userGuess) {
         if (waitingForReplay) {
-            return "Click RESET to play again";
+            return "Your Guess was wrong !" +
+                    "Click RESET to play again";
         }
         if (userGuess == random) {
             if (level == 1) {
